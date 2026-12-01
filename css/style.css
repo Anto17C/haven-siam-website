@@ -2661,6 +2661,12 @@ a.info-card:hover .info-card-link { color: var(--coral-600); }
   margin-top: 1.75rem;
 }
 
+.city-sources {
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
 /* ---------- Accessibility: skip link and main landmark ---------- */
 .skip-link {
   position: absolute;
