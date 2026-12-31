@@ -2725,3 +2725,11 @@ a.info-card:hover .info-card-link { color: var(--coral-600); }
 main:focus {
   outline: none;
 }
+
+/* Register a Company: small-business steps and separate quotes */
+.small-business .about-partner-inner { max-width: 1160px; }
+.separate-quotes .hero-actions { margin-top: 1.5rem; }
+body.lang-th .small-business .info-card-title { font-family: 'Noto Sans Thai', var(--font-body); }
+@media (max-width: 860px) {
+  .separate-quotes .hero-actions { justify-content: center; }
+}
